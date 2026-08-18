@@ -1,0 +1,6 @@
+node_modules/
+.next/
+generated/
+.env
+*.log
+tests/setup.ts.bak
